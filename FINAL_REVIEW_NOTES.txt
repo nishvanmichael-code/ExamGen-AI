@@ -1,0 +1,28 @@
+EXAMGEN AI — FINAL TARGETED REVIEW
+Date: 4 December 2026
+
+Inputs reviewed:
+- ExamGenAI_ziro_final(1).zip
+- ExamGenAI_Question_Paper (5)(1).pdf
+- ExamGenAI_Answer_Key_Rubric (5)(1).pdf
+
+PDF findings:
+- Q2 overgeneralizes classification data requirements.
+- Q3 gives an invalid/incomplete reason for least-squares coefficient uniqueness.
+- Q4 confuses cross-validation with held-out test-set evaluation.
+- Q6 mislabels DBSCAN as dimensionality reduction and is grossly overloaded for 1 mark.
+- Q8-Q10 mix clustering and dimensionality reduction; Q9 invents data-specific outcomes and variance figures without supplied data.
+- Q10 claims DBSCAN dimensionality reduction; DBSCAN is a clustering algorithm.
+- The paper and answer key share 10 question numbers and marks, but content correctness is not established.
+
+Changes:
+- core/logic_check.py: deterministic warning/rejection patterns for selected ML category errors.
+- agent/graph.py: module-topic-filtered syllabus excerpt even for short syllabi; explicit module-isolation instruction.
+- tests/test_count_and_claims.py: regression tests for false and qualified ML claims.
+- README.md: disclosed scope and verification results.
+
+Tests:
+- Focused suite: 88 passed, 9 skipped.
+- Full suite attempted but collection stopped at tests/test_examgen.py because `ollama` is not installed in this packaging environment.
+- No real Ollama generation, macOS integration or Streamlit browser test was performed.
+- Pattern checks are not a proof of academic correctness. Faculty must inspect every question and answer.

@@ -1,0 +1,10 @@
+SAMPLE PREVIOUS-YEAR PAPER (synthetic test data, not an official university paper)
+Artificial Intelligence - Internal Assessment - Maximum Marks: 20
+
+1. Explain how an admissible heuristic guarantees that A* search finds an optimal path. [5]
+
+2. Compare breadth first search and depth first search in terms of memory use and completeness. [5]
+
+3. Construct the truth table for (P → Q) ∧ P and state whether it is a tautology. [5]
+
+4. Describe the difference between forward chaining and backward chaining with an example. [5]

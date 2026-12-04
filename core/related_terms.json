@@ -1,0 +1,6 @@
+{
+  "search algorithms": ["breadth first search", "depth first search", "bfs", "dfs", "uniform cost search", "a*", "state space", "frontier", "goal state", "search tree", "graph traversal"],
+  "heuristics": ["heuristic function", "admissible", "best first search", "hill climbing", "a*", "estimated cost"],
+  "propositional logic": ["proposition", "truth table", "logical connective", "tautology", "satisfiability", "conjunction", "disjunction", "implication", "knowledge base"],
+  "inference rules": ["modus ponens", "modus tollens", "resolution", "entailment", "forward chaining", "backward chaining", "syllogism", "deduce"]
+}

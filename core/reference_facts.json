@@ -1,0 +1,18 @@
+{
+  "breadth first search": "BFS uses a FIFO queue and expands level by level. It finds a path with the fewest edges; it is cost-optimal only when all step costs are equal. It does not use heuristic values.",
+  "depth first search": "DFS uses a stack or recursion, follows one branch deeply and BACKTRACKS at dead ends. It does not guarantee a shortest path and can fail to terminate in infinite or cyclic spaces without a visited check.",
+  "greedy best first": "Greedy best-first search expands the node with the smallest heuristic h(n). It is not guaranteed optimal.",
+  "a*": "A* expands the node with the smallest f(n)=g(n)+h(n). Tree search is optimal with an admissible h; graph search without reopening needs a consistent h.",
+  "heuristic": "An admissible heuristic never overestimates the true remaining cost. A consistent heuristic satisfies h(n) <= c(n,n') + h(n').",
+  "truth table": "A formula with n variables has 2^n rows. Satisfiable: true in at least one row. Tautology: true in all rows. Contradiction: false in all rows.",
+  "logical equivalence": "Two formulas are equivalent only if they have the same truth value in every row. P→Q is equivalent to ¬P∨Q.",
+  "modus": "Modus Ponens: from P→Q and P infer Q. Modus Tollens: from P→Q and ¬Q infer ¬P. Inferring P from Q is invalid.",
+  "forward chaining": "Forward chaining is data-driven: it applies rules to known facts until the goal is derived or nothing new follows.",
+  "backward chaining": "Backward chaining is goal-driven: it starts from the goal and recursively proves the premises of rules that conclude it.",
+  "intelligent agent": "An agent perceives its environment through sensors and acts through actuators.",
+  "agent": "Agent types differ: a simple reflex agent uses only the current percept; a model-based reflex agent keeps internal state; a goal-based agent plans actions to reach goals (it can handle obstacles by search); a utility-based agent maximises a utility measure.",
+  "peas": "PEAS (Performance measure, Environment, Actuators, Sensors) describes a task environment; it does not compute paths.",
+  "uniform cost": "Uniform cost search expands the lowest path cost g(n) first and is cost-optimal when step costs are positive.",
+  "uninformed": "Uniform cost search is cost-optimal for positive step costs; BFS only for equal step costs; DFS is not optimal.",
+  "state space": "A state space is defined by an initial state, actions, a transition model, a goal test and path costs."
+}
